@@ -3,14 +3,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-07 17:10+0200\n"
+"POT-Creation-Date: 2026-11-26 10:30+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Translate Toolkit 3.19.18\n"
+"X-Generator: Translate Toolkit 3.20.0\n"
 
 #: resources/locales/en/methodology.md:1
 msgid "CO₂-Budget calculation"
@@ -41,15 +41,15 @@ msgstr ""
 #: resources/locales/en/methodology.md:27
 msgid ""
 "We compare the scaled-down budget with the actually measured emissions. The cities for which the CO₂ budget tool is "
-"available measure their emissions according to the [BISKO methodology]{1}. The CO₂ accounting for Heidelberg until 2018 "
-"shows that the so-called BISKO emissions cover only around 64 % of the total emissions caused by the Heidelberg's "
-"population. The reason for this incomplete coverage is that, put simply, the BISKO standard only takes into account "
-"emissions generated within the city limits, but not those caused by the city's population outside those boundaries. As "
-"we use the emission values determined by the cities according to the BISKO methodology, we must also take a nuanced "
-"view of the CO₂ budget for the selected city . A part of the budget, in the case of Heidelberg precisely 64 %, can be "
-"allocated to BISKO emissions. The remainder is reserved for non-BISKO emissions. According to this reasoning, and "
-"assuming that the share of BISKO emissions in total emissions is similar across all available cities, the final CO₂ "
-"budget represents only 64 % of the total budget of the local urban population."
+"available measure their emissions according to the [BISKO methodology]{1} (in German). The CO₂ accounting for "
+"Heidelberg until 2018 shows that the so-called BISKO emissions cover only around 64 % of the total emissions caused by "
+"the Heidelberg's population. The reason for this incomplete coverage is that, put simply, the BISKO standard only takes "
+"into account emissions generated within the city limits, but not those caused by the city's population outside those "
+"boundaries. As we use the emission values determined by the cities according to the BISKO methodology, we must also "
+"take a nuanced view of the CO₂ budget for the selected city . A part of the budget, in the case of Heidelberg precisely "
+"64 %, can be allocated to BISKO emissions. The remainder is reserved for non-BISKO emissions. According to this "
+"reasoning, and assuming that the share of BISKO emissions in total emissions is similar across all available cities, "
+"the final CO₂ budget represents only 64 % of the total budget of the local urban population."
 msgstr ""
 
 #: resources/locales/en/methodology.md:42
@@ -61,7 +61,7 @@ msgid "The calculation of the CO₂-budget are based on data on the global CO₂
 msgstr ""
 
 #: resources/locales/en/methodology.md:46
-msgid "Emission data"
+msgid "Emission data (Sources in German)"
 msgstr ""
 
 #: resources/locales/en/methodology.md:48

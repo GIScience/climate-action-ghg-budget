@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ghg_budget VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-10-07 17:11+0200\n"
+"POT-Creation-Date: 2026-11-26 10:45+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -119,8 +119,8 @@ msgstr ""
 msgid ""
 "**BISKO CO₂-budget 2016 (1000 tons):** The CO₂-budgets still available to {city_name} in 2016, when the Paris climate"
 " targets were decided. [BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote"
-"/Beschreibung_der_BISKO-Methodik.pdf) is a standard developed by the Institute for Energy and Environmental Research "
-"(IFEU), according to which many cities such as {city_name} estimate their emissions."
+"/Beschreibung_der_BISKO-Methodik.pdf) (in German) is a standard developed by the Institute for Energy and "
+"Environmental Research (IFEU), according to which many cities such as {city_name} estimate their emissions."
 msgstr ""
 
 #: ghg_budget/components/artifact.py:127
@@ -173,8 +173,8 @@ msgid ""
 "**BISKO CO₂-budget {NOW_YEAR} (1000 tons):** CO₂-budgets currently still available to {city_name} to meet the "
 "temperature limit with an 83&nbsp;% probability. A negative value means that the available budget has already been "
 "exceeded. [BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-"
-"Methodik.pdf) is a standard developed by the Institute for Energy and Environmental Research (IFEU), which many "
-"cities such as {city_name} use to estimate their emissions."
+"Methodik.pdf) (in German) is a standard developed by the Institute for Energy and Environmental Research (IFEU), "
+"which many cities such as {city_name} use to estimate their emissions."
 msgstr ""
 
 #: ghg_budget/components/artifact.py:231
@@ -306,15 +306,15 @@ msgstr ""
 msgid "is not consumed"
 msgstr ""
 
-#: ghg_budget/components/calculate.py:178 ghg_budget/components/calculate.py:492 ghg_budget/components/calculate.py:525
+#: ghg_budget/components/calculate.py:178 ghg_budget/components/calculate.py:491 ghg_budget/components/calculate.py:525
 msgid "."
 msgstr ""
 
-#: ghg_budget/components/calculate.py:257 ghg_budget/components/figures.py:28 ghg_budget/components/figures.py:139
+#: ghg_budget/components/calculate.py:256 ghg_budget/components/figures.py:28 ghg_budget/components/figures.py:139
 msgid "1.7 °C"
 msgstr ""
 
-#: ghg_budget/components/calculate.py:257 ghg_budget/components/figures.py:28 ghg_budget/components/figures.py:149
+#: ghg_budget/components/calculate.py:256 ghg_budget/components/figures.py:28 ghg_budget/components/figures.py:149
 msgid "2.0 °C"
 msgstr ""
 

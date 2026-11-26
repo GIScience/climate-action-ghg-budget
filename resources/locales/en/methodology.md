@@ -26,7 +26,7 @@ This urban budget encompasses all CO₂ emissions caused by the local population
 
 We compare the scaled-down budget with the actually measured emissions.
 The cities for which the CO₂ budget tool is available measure their emissions according to
-the [BISKO methodology](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf).
+the [BISKO methodology](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) (in German).
 The CO₂ accounting for Heidelberg until 2018 shows that the so-called BISKO emissions cover only around 64 % of the
 total emissions caused by the Heidelberg's population.
 The reason for this incomplete coverage is that, put simply, the BISKO standard only takes into account emissions
@@ -43,7 +43,7 @@ available cities, the final CO₂ budget represents only 64 % of the total budge
 
 The calculation of the CO₂-budget are based on data on the global CO₂-budget by the IPCC.
 
-## Emission data
+## Emission data (Sources in German)
 
 | City       | Source for yearly emissions                                                                                                                                                                   | Source for emission estimates                                                   |
 |------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|

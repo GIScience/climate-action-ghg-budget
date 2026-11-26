@@ -13,11 +13,11 @@ Anteil zur Begrenzung der globalen Erwärmung auf eine bestimmte Temperatur (1,5
 dies herauszufinden, berechnen wir zuerst das weltweite CO₂-Budget, das uns zur Verfügung steht, um die Erwärmung auf
 die eben genannten Temperaturen zu begrenzen. Da das Pariser Klimaabkommen Ende 2015 beschlossen wurde, beziehen wir uns
 auf das CO₂-Budget ab dem Jahr 2016. Wir nutzen jedoch Zahlen zum weltweiten CO₂-Budget aus dem [IPCC-Bericht von 2021
-(Tabelle SPM.2, S. 29)](https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf). Dort wird das globale
-Budget ab 2020 angegeben. Um trotzdem das Budget ab 2016 zu ermitteln, addieren wir zum globalen Budget von 2020 die
-weltweiten CO₂-Emissionen zwischen 2016 und 2020 hinzu. Anschließend wird das globale CO₂-Budget für verschiedene
-Temperaturgrenzwerte auf den Anteil der gewählten Stadt an der Weltbevölkerung heruntergerechnet. Dieses städtische
-Budget umfasst alle von der lokalen Bevölkerung verursachten CO₂-Emissionen.
+(Tabelle SPM.2, S. 29)](https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf) (auf Englisch). Dort
+wird das globale Budget ab 2020 angegeben. Um trotzdem das Budget ab 2016 zu ermitteln, addieren wir zum globalen Budget
+von 2020 die weltweiten CO₂-Emissionen zwischen 2016 und 2020 hinzu. Anschließend wird das globale CO₂-Budget für
+verschiedene Temperaturgrenzwerte auf den Anteil der gewählten Stadt an der Weltbevölkerung heruntergerechnet. Dieses
+städtische Budget umfasst alle von der lokalen Bevölkerung verursachten CO₂-Emissionen.
 
 Dem heruntergerechneten Budget stellen wir die tatsächlich gemessenen Emissionen gegenüber. Die Städte, für die das
 CO₂-Budget-Tool verfügbar ist, messen ihre Emissionen nach der [BISKO

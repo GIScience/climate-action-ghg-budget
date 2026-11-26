@@ -119,7 +119,7 @@ def build_budget_table_artifact(table: pd.DataFrame, resources: ComputationResou
     description_bisko_2016 = tr(
         '**BISKO CO₂-budget 2016 (1000 tons):** The CO₂-budgets still available to {city_name} in 2016, when the Paris '
         'climate targets were decided. '
-        '[BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) '
+        '[BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) (in German) '
         'is a standard developed by the Institute for Energy and Environmental Research (IFEU), according to which '
         'many cities such as {city_name} estimate their emissions.'
     )
@@ -208,7 +208,7 @@ def build_budget_table_simple_artifact(
         '**BISKO CO₂-budget {NOW_YEAR} (1000 tons):** CO₂-budgets currently still available to {city_name} to meet the '
         'temperature limit with an 83&nbsp;% probability. '
         'A negative value means that the available budget has already been exceeded. '
-        '[BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) '
+        '[BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) (in German) '
         'is a standard developed by the Institute for Energy and Environmental Research (IFEU), which many cities such '
         'as {city_name} use to estimate their emissions.'
     )

@@ -20,7 +20,7 @@ population share of the world population.
 This gives us the CO₂ budget that would be fair for the selected city.
 
 The cities for which the CO₂ budget tool is available measure their emissions according to a specific standard,
-the [BISKO framework](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf).
+the [BISKO framework](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) (in German).
 This estimate shows how much CO₂ is generated in the selected city.
 However, BISKO only records emissions that arise directly within the city, such as those from cars or heating systems.
 It does not account for emissions caused by residents of the city outside the city limits, for example through air
