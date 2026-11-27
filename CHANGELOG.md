@@ -13,6 +13,7 @@ and this project mostly adheres to [Semantic Versioning](https://semver.org/spec
 - Update pandas to v3
 - Update CI and dockerfile to simplify and correct poetry installing location
 - Insert remarks about the language of linked websites ([#79](https://gitlab.heigit.org/climate-action/plugins/ghg-budget/-/work_items/79))
+- Explain business as usual reduction path ([#80](https://gitlab.heigit.org/climate-action/plugins/ghg-budget/-/work_items/80))
 
 ### Fixed
 

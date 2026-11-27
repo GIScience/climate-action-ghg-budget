@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ghg_budget VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-26 10:45+0100\n"
+"POT-Creation-Date: 2026-11-27 08:56+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -260,26 +260,28 @@ msgid ""
 "which emissions drop to zero. Thus, the sum of the values in each curve corresponds approximately to the CO₂-budget "
 "of {bisko_budget_now_year} kilotons. The chart shows that we have more time to become CO₂-neutral if we reduce "
 "emissions by {percentage_decrease}&nbsp;% each year than if we reduce them linearly. The budget is used up "
-"particularly quickly if we do not reduce emissions at all."
+"particularly quickly if we do not reduce emissions at all. The \"business as usual\" scenario shows that to comply "
+"with the 2&nbsp;°C temperature limit, the emissions would suddenly have to drop to zero when the budget is exhausted."
+" Of course, this is not a realistic scenario."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:397
+#: ghg_budget/components/artifact.py:399
 #, python-brace-format
 msgid ""
 "This diagram only shows fictive scenarios. You can find a projection of the real emissions of {city_name} on the left"
 " under \"Development of CO₂-emissions in {city_name}\"."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:427
+#: ghg_budget/components/artifact.py:429
 msgid "Comparison of CO₂-emission reduction"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:428
+#: ghg_budget/components/artifact.py:430
 #, python-brace-format
 msgid "Average yearly reduction rate of CO₂-emissions from 2016 to {NOW_YEAR}"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:431
+#: ghg_budget/components/artifact.py:433
 #, python-brace-format
 msgid ""
 "This figure shows the annual CO₂ emission reduction rates for cities for which emission data is currently available. "
@@ -287,7 +289,7 @@ msgid ""
 "CO₂ emissions in accordance with the BISKO standard and covers the period from 2016 to {NOW_YEAR}."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:438
+#: ghg_budget/components/artifact.py:440
 msgid ""
 "Note that the last year of reported data differs between cities: Berlin (2023), Bonn (2022), Hamburg (2019), "
 "Heidelberg (2022), and Karlsruhe (2019). Emission data beyond these years are based on estimates and not on reported "

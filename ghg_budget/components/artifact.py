@@ -391,7 +391,9 @@ def build_emission_reduction_chart_artifact(
         '{bisko_budget_now_year} kilotons. '
         'The chart shows that we have more time to become CO₂-neutral if we reduce emissions by '
         '{percentage_decrease}&nbsp;% each year than if we reduce them linearly. '
-        'The budget is used up particularly quickly if we do not reduce emissions at all.'
+        'The budget is used up particularly quickly if we do not reduce emissions at all. The "business as usual" '
+        'scenario shows that to comply with the 2&nbsp;°C temperature limit, the emissions would suddenly have to drop '
+        'to zero when the budget is exhausted. Of course, this is not a realistic scenario.'
     )
     description_outro = tr(
         'This diagram only shows fictive scenarios. '
