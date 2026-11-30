@@ -22,7 +22,7 @@ def get_info() -> PluginInfo:
     aoi_constraints = [
         [
             CoveredByGeomConstraint(
-                description='One of the available cities.',
+                description='Berlin, Bonn, Hamburg, Heidelberg, Karlsruhe',
                 geom=cities,
             ),
         ]
