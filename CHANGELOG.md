@@ -19,6 +19,7 @@ and this project mostly adheres to [Semantic Versioning](https://semver.org/spec
 
 - slimmed bloated docker image by using multi-stage build
 - fix: add temperature column to simple table, round values in simple table and update URL of Bonn data source
+- fix CI to use buildah instead of k8s
 
 ## [1.4.2](https://gitlab.heigit.org/climate-action/plugins/ghg-budget/-/releases/1.4.2) - 2026-09-10
 
