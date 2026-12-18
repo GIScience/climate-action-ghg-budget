@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ghg_budget VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-27 08:56+0100\n"
+"POT-Creation-Date: 2026-12-18 11:12+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -48,17 +48,17 @@ msgid ""
 "below 2&nbsp;°C."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:49 ghg_budget/components/artifact.py:328
+#: ghg_budget/components/artifact.py:49 ghg_budget/components/artifact.py:331
 #, python-brace-format, python-format
 msgid ""
 "Note: The emission values do not represent the entire emissions of {city_name} but only about 64&nbsp;% of the "
-"emissions. This is due to how emissions are determined according to the BISKO-Standard. The BISKO-Standard reflects, "
-"in simple terms, only emissions within the city boundaries of {city_name} but not those emitted by inhabitants of "
-"{city_name} outside the city area. More information on the BISKO classification can be found on the left under \"Read"
-" about the methodology\"."
+"emissions. This is due to how emissions are determined according to the BISKO-Standard (Hertle et al. 2016). The "
+"BISKO-Standard reflects, in simple terms, only emissions within the city boundaries of {city_name} but not those "
+"emitted by inhabitants of {city_name} outside the city area. More information on the BISKO classification can be "
+"found on the left under \"Read about the methodology\"."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:63 ghg_budget/components/artifact.py:288 ghg_budget/components/artifact.py:342
+#: ghg_budget/components/artifact.py:63 ghg_budget/components/artifact.py:291 ghg_budget/components/artifact.py:345
 #, python-brace-format
 msgid ""
 "**Because we do not have any emission projections for {city_name}, we created our own estimation. It is not based on "
@@ -66,22 +66,22 @@ msgid ""
 "from ours.**"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:85
+#: ghg_budget/components/artifact.py:86
 #, python-brace-format
 msgid "{NOW_YEAR} BISKO CO₂-budget (1000 tons)"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:89 ghg_budget/components/artifact.py:185
+#: ghg_budget/components/artifact.py:90 ghg_budget/components/artifact.py:187
 #, python-brace-format
 msgid "{city_name} CO₂ budget"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:90 ghg_budget/components/artifact.py:186
+#: ghg_budget/components/artifact.py:91 ghg_budget/components/artifact.py:188
 #, python-brace-format
 msgid "How much of the CO₂-budget of {city_name} is already consumed?"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:92
+#: ghg_budget/components/artifact.py:93
 #, python-brace-format, python-format
 msgid ""
 "To limit the temperature increase to the respective maximum value with a probability of 67&nbsp;% or 83&nbsp;%, "
@@ -92,45 +92,46 @@ msgid ""
 "2&nbsp;°C respectively): These also mean that more CO₂ may still be emitted."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:101 ghg_budget/components/artifact.py:195
+#: ghg_budget/components/artifact.py:102 ghg_budget/components/artifact.py:197
 msgid "**Explanation of the columns**"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:103 ghg_budget/components/artifact.py:197
+#: ghg_budget/components/artifact.py:104 ghg_budget/components/artifact.py:199
 msgid ""
 "**Temperature limit (°C):** Target limit on maximum warming. The Paris Agreement stipulates limiting the temperature "
 "increase to well below 2&nbsp;°C. Global warming of 1.5&nbsp;°C already increases the risk of extreme weather events "
 "such as heatwaves and heavy rainfall. At 2&nbsp;°C of warming, these risks will be considerably higher. The specific "
 "impacts, however, depend on the trajectory of greenhouse gas emissions — in particular on whether and by how much the"
 " 1.5&nbsp;°C threshold is temporarily exceeded. Further information on the effects of 1.5&nbsp;°C warming and "
-"2&nbsp;°C warming respectively can be found "
-"[here](https://www.ipcc.ch/site/assets/uploads/sites/2/2018/12/SR15_FAQ_Low_Res.pdf) under FAQ 3.1."
+"2&nbsp;°C warming respectively can be found in [IPCC "
+"(2018)](https://www.ipcc.ch/site/assets/uploads/sites/2/2018/12/SR15_FAQ_Low_Res.pdf) under FAQ 3.1."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:114
+#: ghg_budget/components/artifact.py:115
 msgid ""
 "**Probability:** The exact increase in temperature for a certain amount of emitted CO₂ cannot be predicted exactly. "
 "The International Panel on Climate Change (IPCC) therefore calculates global CO₂-budgets for various probabilities of"
 " staying below temperature thresholds."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:120
+#: ghg_budget/components/artifact.py:121
 #, python-brace-format
 msgid ""
 "**BISKO CO₂-budget 2016 (1000 tons):** The CO₂-budgets still available to {city_name} in 2016, when the Paris climate"
 " targets were decided. [BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote"
-"/Beschreibung_der_BISKO-Methodik.pdf) (in German) is a standard developed by the Institute for Energy and "
-"Environmental Research (IFEU), according to which many cities such as {city_name} estimate their emissions."
+"/Beschreibung_der_BISKO-Methodik.pdf) (Hertle et al. 2016, in German) is a standard developed by the Institute for "
+"Energy and Environmental Research (IFEU), according to which many cities such as {city_name} estimate their "
+"emissions."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:127
+#: ghg_budget/components/artifact.py:128
 #, python-brace-format
 msgid ""
 "**{NOW_YEAR} BISKO CO₂-budget (1000 tons):** CO₂-budget still available to {city_name}. A negative value means that "
 "the available budget has already been exceeded."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:131 ghg_budget/components/artifact.py:216
+#: ghg_budget/components/artifact.py:132 ghg_budget/components/artifact.py:218
 #, python-brace-format
 msgid ""
 "**CO₂-budget consumed (year):** When the CO₂-budgets will be exhausted depends on how quickly we reduce our emissions"
@@ -140,7 +141,7 @@ msgid ""
 "budget."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:139 ghg_budget/components/artifact.py:224
+#: ghg_budget/components/artifact.py:140 ghg_budget/components/artifact.py:226
 #, python-brace-format
 msgid ""
 "**Note:** The CO₂-budgets in this table do not mean that the temperature limits will automatically be met if "
@@ -149,16 +150,16 @@ msgid ""
 " and to illustrate their share of global emissions."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:146
+#: ghg_budget/components/artifact.py:147
 msgid "You can find more information on CO₂-budgets on the left under \"Read about the methodology\"."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:181
+#: ghg_budget/components/artifact.py:183
 #, python-brace-format
 msgid "BISKO CO₂-budget {NOW_YEAR} (1000 tons)"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:189
+#: ghg_budget/components/artifact.py:191
 #, python-brace-format
 msgid ""
 "To limit warming to the respective maximum temperature value, {city_name} only has a limited CO₂-budget at its "
@@ -167,25 +168,25 @@ msgid ""
 "2&nbsp;°C respectively), more CO₂ may still be emitted."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:208
+#: ghg_budget/components/artifact.py:210
 #, python-brace-format
 msgid ""
 "**BISKO CO₂-budget {NOW_YEAR} (1000 tons):** CO₂-budgets currently still available to {city_name} to meet the "
 "temperature limit with an 83&nbsp;% probability. A negative value means that the available budget has already been "
 "exceeded. [BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-"
-"Methodik.pdf) (in German) is a standard developed by the Institute for Energy and Environmental Research (IFEU), "
-"which many cities such as {city_name} use to estimate their emissions."
+"Methodik.pdf) (Hertle et al. 2016, in German) is a standard developed by the Institute for Energy and Environmental "
+"Research (IFEU), which many cities such as {city_name} use to estimate their emissions."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:231
+#: ghg_budget/components/artifact.py:233
 msgid "You can find more information on CO₂-budgets on the left under \"Calculation of the CO₂-budget\"."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:263
+#: ghg_budget/components/artifact.py:266
 msgid "How much CO₂-budget has already been emitted?"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:265
+#: ghg_budget/components/artifact.py:268
 #, python-brace-format
 msgid ""
 "The share of {city_name}'s emissions on the global CO₂-emission that, with an  83 % probability, would keep warming "
@@ -193,7 +194,7 @@ msgid ""
 "until {aoi_emission_end_year})."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:270
+#: ghg_budget/components/artifact.py:273
 #, python-brace-format
 msgid ""
 "The chart shows the CO₂-budgets available to {city_name} since the 2015 Paris Climate Conference to meet various "
@@ -208,17 +209,17 @@ msgid ""
 "below 2&nbsp;°C."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:311
+#: ghg_budget/components/artifact.py:314
 #, python-brace-format
 msgid "Cumulative CO₂-emissions in {city_name}"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:312
+#: ghg_budget/components/artifact.py:315
 #, python-brace-format
 msgid "Total CO₂-emissions in {city_name} per year since 2016 (in 1000 tons)"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:315
+#: ghg_budget/components/artifact.py:318
 #, python-brace-format
 msgid ""
 "A reduction in CO₂ emissions does not mean that the concentration of CO₂ in the atmosphere decreases, but merely that"
@@ -231,19 +232,19 @@ msgid ""
 " implemented."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:371
+#: ghg_budget/components/artifact.py:375
 #, python-brace-format
 msgid "CO₂-emission reduction paths for {city_name}"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:373
+#: ghg_budget/components/artifact.py:377
 #, python-brace-format
 msgid ""
 "Selection of potential CO₂-reduction paths of {city_name} that stay below the temperature threshold of 2°C with 83 % "
 "probability"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:378
+#: ghg_budget/components/artifact.py:382
 msgid ""
 "Many cities have already used up their CO₂-budget for meeting the 1.5&nbsp;°C temperature limit and will soon have "
 "used up the budget for 1.7&nbsp;°C as well. This chart therefore illustrates a selection of possible CO₂ reduction "
@@ -251,7 +252,7 @@ msgid ""
 "limiting the temperature increase to well below 2&nbsp;°C."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:386
+#: ghg_budget/components/artifact.py:390
 #, python-brace-format, python-format
 msgid ""
 "In {NOW_YEAR}, the city of {city_name} still has a CO₂-budget of approximately {bisko_budget_now_year} kilotons "
@@ -265,23 +266,23 @@ msgid ""
 " Of course, this is not a realistic scenario."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:399
+#: ghg_budget/components/artifact.py:403
 #, python-brace-format
 msgid ""
 "This diagram only shows fictive scenarios. You can find a projection of the real emissions of {city_name} on the left"
 " under \"Development of CO₂-emissions in {city_name}\"."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:429
+#: ghg_budget/components/artifact.py:433
 msgid "Comparison of CO₂-emission reduction"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:430
+#: ghg_budget/components/artifact.py:434
 #, python-brace-format
 msgid "Average yearly reduction rate of CO₂-emissions from 2016 to {NOW_YEAR}"
 msgstr ""
 
-#: ghg_budget/components/artifact.py:433
+#: ghg_budget/components/artifact.py:437
 #, python-brace-format
 msgid ""
 "This figure shows the annual CO₂ emission reduction rates for cities for which emission data is currently available. "
@@ -289,7 +290,7 @@ msgid ""
 "CO₂ emissions in accordance with the BISKO standard and covers the period from 2016 to {NOW_YEAR}."
 msgstr ""
 
-#: ghg_budget/components/artifact.py:440
+#: ghg_budget/components/artifact.py:444
 msgid ""
 "Note that the last year of reported data differs between cities: Berlin (2023), Bonn (2022), Hamburg (2019), "
 "Heidelberg (2022), and Karlsruhe (2019). Emission data beyond these years are based on estimates and not on reported "

@@ -48,7 +48,7 @@ def build_time_chart_artifact(
     description_remark = tr(
         'Note: The emission values do not represent the entire emissions of {city_name} but only about 64&nbsp;% of '
         'the emissions. '
-        'This is due to how emissions are determined according to the BISKO-Standard. The BISKO-Standard reflects, in '
+        'This is due to how emissions are determined according to the BISKO-Standard (Hertle et al. 2016). The BISKO-Standard reflects, in '
         'simple terms, only emissions within the city boundaries of {city_name} but not those emitted by inhabitants '
         'of {city_name} outside the city area. '
         'More information on the BISKO classification can be found on the left under "Read about the methodology".'
@@ -71,6 +71,7 @@ def build_time_chart_artifact(
         summary=summary,
         description=description,
         filename='time_chart',
+        sources={'hertle2016ifeu'},
     )
 
     result = create_plotly_chart_artifact(
@@ -107,8 +108,8 @@ def build_budget_table_artifact(table: pd.DataFrame, resources: ComputationResou
         'At 2&nbsp;°C of warming, these risks will be considerably higher. '
         'The specific impacts, however, depend on the trajectory of greenhouse gas emissions — in particular on '
         'whether and by how much the 1.5&nbsp;°C threshold is temporarily exceeded. '
-        'Further information on the effects of 1.5&nbsp;°C warming and 2&nbsp;°C warming respectively can be found '
-        '[here](https://www.ipcc.ch/site/assets/uploads/sites/2/2018/12/SR15_FAQ_Low_Res.pdf) under FAQ 3.1.'
+        'Further information on the effects of 1.5&nbsp;°C warming and 2&nbsp;°C warming respectively can be found in '
+        '[IPCC (2018)](https://www.ipcc.ch/site/assets/uploads/sites/2/2018/12/SR15_FAQ_Low_Res.pdf) under FAQ 3.1.'
     )
     description_probability = tr(
         '**Probability:** The exact increase in temperature for a certain amount of emitted CO₂ cannot be predicted '
@@ -119,7 +120,7 @@ def build_budget_table_artifact(table: pd.DataFrame, resources: ComputationResou
     description_bisko_2016 = tr(
         '**BISKO CO₂-budget 2016 (1000 tons):** The CO₂-budgets still available to {city_name} in 2016, when the Paris '
         'climate targets were decided. '
-        '[BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) (in German) '
+        '[BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) (Hertle et al. 2016, in German) '
         'is a standard developed by the Institute for Energy and Environmental Research (IFEU), according to which '
         'many cities such as {city_name} estimate their emissions.'
     )
@@ -165,6 +166,7 @@ def build_budget_table_artifact(table: pd.DataFrame, resources: ComputationResou
         summary=summary,
         description=description,
         filename='ghg_budget_table',
+        sources={'hertle2016ifeu', 'ipcc2018faq'},
     )
 
     result = create_table_artifact(
@@ -201,14 +203,14 @@ def build_budget_table_simple_artifact(
         'At 2&nbsp;°C of warming, these risks will be considerably higher. '
         'The specific impacts, however, depend on the trajectory of greenhouse gas emissions — in particular on '
         'whether and by how much the 1.5&nbsp;°C threshold is temporarily exceeded. '
-        'Further information on the effects of 1.5&nbsp;°C warming and 2&nbsp;°C warming respectively can be found '
-        '[here](https://www.ipcc.ch/site/assets/uploads/sites/2/2018/12/SR15_FAQ_Low_Res.pdf) under FAQ 3.1.'
+        'Further information on the effects of 1.5&nbsp;°C warming and 2&nbsp;°C warming respectively can be found in '
+        '[IPCC (2018)](https://www.ipcc.ch/site/assets/uploads/sites/2/2018/12/SR15_FAQ_Low_Res.pdf) under FAQ 3.1.'
     )
     description_bisko_now = tr(
         '**BISKO CO₂-budget {NOW_YEAR} (1000 tons):** CO₂-budgets currently still available to {city_name} to meet the '
         'temperature limit with an 83&nbsp;% probability. '
         'A negative value means that the available budget has already been exceeded. '
-        '[BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) (in German) '
+        '[BISKO](https://www.kea-bw.de/fileadmin/user_upload/Energiemanagement/Angebote/Beschreibung_der_BISKO-Methodik.pdf) (Hertle et al. 2016, in German) '
         'is a standard developed by the Institute for Energy and Environmental Research (IFEU), which many cities such '
         'as {city_name} use to estimate their emissions.'
     )
@@ -248,6 +250,7 @@ def build_budget_table_simple_artifact(
         summary=summary,
         description=description,
         filename='simple_ghg_budget_table',
+        sources={'hertle2016ifeu', 'ipcc2018faq'},
     )
     result = create_table_artifact(
         data=table,
@@ -327,7 +330,7 @@ def build_cumulative_chart_artifact(
     description_remark = tr(
         'Note: The emission values do not represent the entire emissions of {city_name} but only about 64&nbsp;% of '
         'the emissions. '
-        'This is due to how emissions are determined according to the BISKO-Standard. '
+        'This is due to how emissions are determined according to the BISKO-Standard (Hertle et al. 2016). '
         'The BISKO-Standard reflects, in simple terms, only emissions within the city boundaries of {city_name} but '
         'not those emitted by inhabitants of {city_name} outside the city area. '
         'More information on the BISKO classification can be found on the left under "Read about the methodology".'
@@ -350,6 +353,7 @@ def build_cumulative_chart_artifact(
         summary=summary,
         description=description,
         filename='cumulative_chart',
+        sources={'hertle2016ifeu'},
     )
     result = create_plotly_chart_artifact(
         figure=fig,
